@@ -1,2 +1,2 @@
-# -steam-Description-GIF-
-公開可用於steam中Description的gif庫存
+# GIF-library-used-in-Steam-Workshop
+公開可用於steam的Workshop項目Description的gif庫存
